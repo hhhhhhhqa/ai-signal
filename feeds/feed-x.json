@@ -5,18 +5,7 @@
       "name": "Andrej Karpathy",
       "domain": "ai",
       "tier": "analyst",
-      "tweets": [
-        {
-          "id": "2125779541952246039",
-          "text": "I asked Claude to populate a Civilization-style game map with real data from the US. Opus 5.5 downloaded and parse a ton of public data and 7 hours and 45K lines of code later... it works :)\n\n- 31 real data sources including Census, BEA, BLS, EIA, NOAA, USGS, DoD, NPS, FAA, FEMA, CDC...\n- Real elevation, land cover, GDP, jobs, power plants, mines, ports, airports, bases, parks, universities, freight flows, disasters; all reconciled onto one 25 km hex grid.\n- The data is converted into Civilization language, e.g. Gold yield is GDP. A city's districts are its real industry specializations: San Jose gets a Campus, Detroit is \"Motor city\". Its citizens are its real workforce: 1 in 4 San Jose workers are engineers, coders or scientists, against 1 in 14 nationally. Wonders are chosen by published rules, such as national parks by visitor numbers and universities by R&D spending, etc etc.\n- 19 lenses (income, degrees, faith, disasters…), a City View for 524 metros, and nine advisors plus an Explorer. The Explorer turns any column for any of 3,100+ counties into a table and scatter plot, linked to the map.\n- Claude decided to skip a few states and territories sry\n- Built using Claude Code desktop app, Opus 5.5 on medium and turning on ultracode.\n\nIt's deployed here: \nhttps://\nkarpathy.ai/usaciv/ and the \"?\" has the source link too. I don't exactly know where I was going with this but it's really fun to browse and play with. Possibly it can be expanded or built into a game. I only have half of my weekly Claude quote left though so someone else will have to take over :D. Claude also made a trailer:",
-          "created_at": "2026-11-26T02:31:52.000Z",
-          "like_count": 27159,
-          "retweet_count": 3101,
-          "reply_count": 1516,
-          "engagement_score": 34877,
-          "url": "https://x.com/karpathy/status/2125779541952246039"
-        }
-      ]
+      "tweets": []
     },
     {
       "handle": "swyx",
@@ -25,44 +14,54 @@
       "tier": "analyst",
       "tweets": [
         {
-          "id": "2125969097276178943",
-          "text": "the amount of saas founders having to refound their decade+ old company is visibly going up in the timeline and 1) its causing a reckoning with lazy saas lockin business models, 2) it’s kinda cool that we all get to see them work thru this problem live",
-          "created_at": "2026-11-26T15:05:06.000Z",
-          "like_count": 613,
-          "retweet_count": 53,
-          "reply_count": 239,
-          "engagement_score": 958,
-          "url": "https://x.com/swyx/status/2125969097276178943"
+          "id": "2126528882262348003",
+          "text": "worthwhile talk on whats going on with the neolab reinventions\n\n[Quoting @GergelyOrosz] Feels like the most straightforward way these days get an offer from Anthropic or OpenAI is “work at Cloudflare”\n\n(which itself is hard enough to do fwiw)",
+          "created_at": "2026-11-28T04:09:29.000Z",
+          "like_count": 506,
+          "retweet_count": 19,
+          "reply_count": 30,
+          "engagement_score": 574,
+          "url": "https://x.com/swyx/status/2126528882262348003"
         },
         {
-          "id": "2125627281230205435",
-          "text": "\"Cost per task is a misleading metric; the scarce resource is human attention, not token cost.\"\n\nbeware the pareto frontier charts that make you believe you can reduce every model to 2 numbers; it can hide some AWFUL reliability issues👏",
-          "created_at": "2026-11-25T16:26:50.000Z",
-          "like_count": 349,
-          "retweet_count": 42,
-          "reply_count": 233,
-          "engagement_score": 666,
-          "url": "https://x.com/swyx/status/2125627281230205435"
-        },
-        {
-          "id": "2126201671026180469",
-          "text": "beating cursor and t3code on day 0. strong start",
-          "created_at": "2026-11-27T06:29:15.000Z",
-          "like_count": 466,
+          "id": "2126643285443919993",
+          "text": "theres a lot of disingenuous/wishful thinking on “open catching up to closed” and more recently have heard that a few top open models are benchmaxxed (rank much lower on any private eval)\n\nthis pretrain pplx estimate probably better reflects reality at least from a pretrain perspective. \n\nthe good news - open models eventually get there! only 1.5 year behind!\n\nthe bad news - best model rn is opus 4.1/gemini 2.5 tier. unusable by 2027 standard\n\nposttraining is NOT to be ignored and in fact @jietang has been basically entirely investing in scaling posttraining for glm. but generally intelligent “big model smell” is probably best tracked by pplx\n\n[Quoting @anpaure] I found a way to estimate log-perplexity/BPB for all frontier models! Introducing the Anpaure Pretrain Index.\nResults are shocking: Gemini 3.1 Pro was a Fable 5-level pretrain, Chinese pretrains lag behind US by around 8-12 months, and it now makes sense why Opus 5 was a flop!",
+          "created_at": "2026-11-28T11:44:05.000Z",
+          "like_count": 240,
           "retweet_count": 29,
-          "reply_count": 94,
-          "engagement_score": 618,
-          "url": "https://x.com/swyx/status/2126201671026180469"
+          "reply_count": 211,
+          "engagement_score": 509,
+          "url": "https://x.com/swyx/status/2126643285443919993"
         },
         {
-          "id": "2126106139582677088",
-          "text": "i think agentic payments is one of the most divisive yet important themes to get right for 2028. no real in between, either you get in early or you declare its basically never gonna happen",
-          "created_at": "2026-11-27T00:09:39.000Z",
-          "like_count": 150,
-          "retweet_count": 14,
-          "reply_count": 144,
-          "engagement_score": 322,
-          "url": "https://x.com/swyx/status/2126106139582677088"
+          "id": "2126727822316376312",
+          "text": "Why labs DON'T usually have an exclusivity clause when buying data from rl env vendors — big surprise moment for me personally chatting with @gabegreenberg\n\n[Quoting @latentspacepod] 🆕 What data is going into post-training top coding models like Gemini 4 Neon, Anthropic's Opus 5.5 and OpenAI's GPT-6 Astra? Who are the staff engineers creating the RL Envs to replace their own jobs? \n\nThe coding data vendor industry is exploding, and we're excited to dive in:",
+          "created_at": "2026-11-28T17:20:00.000Z",
+          "like_count": 239,
+          "retweet_count": 17,
+          "reply_count": 64,
+          "engagement_score": 337,
+          "url": "https://x.com/swyx/status/2126727822316376312"
+        },
+        {
+          "id": "2126892227586863557",
+          "text": "mildly disagree in that ive been finding imagegen models more \"creative\" and \"aesthetic\" in offering design iterations on existing ui (vs 0 to 1 as simon and claude design emphasize in here). as you might imagine, brownfield is the majority of \"normal\" app work. \n\na simple intuition is that imagen-for-design has constant-cost for generating new image assets and doing spatial reasoning\n\n[Quoting @simonw] Code-driven AI illustrations are more useful than images from dedicated image models: https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/\n\nI thought Anthropic had a product gap: no equivalent to Nano Banana or ChatGPT Images\n\nThey closed it: their text-output models got really good at design through code",
+          "created_at": "2026-11-29T04:13:17.000Z",
+          "like_count": 119,
+          "retweet_count": 25,
+          "reply_count": 158,
+          "engagement_score": 327,
+          "url": "https://x.com/swyx/status/2126892227586863557"
+        },
+        {
+          "id": "2126963500304253119",
+          "text": "design critique pls\n\n[Quoting @C0NWIC] @swyx g, were the heck is dark mode on https://latent.space. \n\nLove the site, but eyes got sun burn now",
+          "created_at": "2026-11-29T08:56:30.000Z",
+          "like_count": 47,
+          "retweet_count": 2,
+          "reply_count": 36,
+          "engagement_score": 87,
+          "url": "https://x.com/swyx/status/2126963500304253119"
         }
       ]
     },
@@ -71,18 +70,7 @@
       "name": "Dylan Patel (SemiAnalysis)",
       "domain": "ai",
       "tier": "analyst",
-      "tweets": [
-        {
-          "id": "2125791910543360088",
-          "text": "It's incredible how good Astra 6.2 is at so many domains such as material science, hardware design, RSI, chip design, finance, legal.\nWhile also being really bad at software engineering relative to the leading models.\nVery interesting as explains why twitter hates it.",
-          "created_at": "2026-11-26T03:21:01.000Z",
-          "like_count": 1181,
-          "retweet_count": 58,
-          "reply_count": 83,
-          "engagement_score": 1380,
-          "url": "https://x.com/dylan522p/status/2125791910543360088"
-        }
-      ]
+      "tweets": []
     },
     {
       "handle": "insane_analyst",
@@ -91,24 +79,24 @@
       "tier": "analyst",
       "tweets": [
         {
-          "id": "2126173686923415876",
-          "text": "Modern security/cryptography relies on fact that factoring product of two large prime num is impractical without quantum computers (which dont work yet.. maybe 2030...). Credible rumors AI found a theoretical way to make this work on regular computers. If true, there will be panic even if it cost like $100M worth of regular (not quantum) compute to break one RSA key. If cost is cheap, we all fucked. Saw rumors earlier this week. I now have reason to beleive the rumors more.",
-          "created_at": "2026-11-27T04:38:04.000Z",
-          "like_count": 971,
-          "retweet_count": 54,
-          "reply_count": 38,
-          "engagement_score": 1117,
-          "url": "https://x.com/insane_analyst/status/2126173686923415876"
+          "id": "2126568057351102838",
+          "text": "Key is last sentence\n\n[Quoting @tailrisked] I think one of the biggest blind spots SALP evangelical types have is assuming everyone finds value in intelligence. Roughly 50% of U.S. adults cannot read a book written at an 8th-grade level. A text based model is definitionally unappealing to these people, even if it contains the answers to our most pressing questions. The vast majority of people want security, comfort and dopamine. A city of math PHDs in their pocket does nothing for them. Finding ways to make AI appealing to the masses remains the main bottleneck imo… we probably have enough compute for all your coding desires",
+          "created_at": "2026-11-28T06:45:09.000Z",
+          "like_count": 135,
+          "retweet_count": 4,
+          "reply_count": 15,
+          "engagement_score": 158,
+          "url": "https://x.com/insane_analyst/status/2126568057351102838"
         },
         {
-          "id": "2125620395239936167",
-          "text": "Wrong. Large cluster deserves premium. A lot of new high quality supply at slashed prices still puts pressure on low quality existing supply.",
-          "created_at": "2026-11-25T15:59:28.000Z",
-          "like_count": 101,
-          "retweet_count": 3,
-          "reply_count": 5,
-          "engagement_score": 112,
-          "url": "https://x.com/insane_analyst/status/2125620395239936167"
+          "id": "2127149617796260217",
+          "text": "\"Is the Irrational Analyst in the room with us right now?\"",
+          "created_at": "2026-11-29T21:16:04.000Z",
+          "like_count": 97,
+          "retweet_count": 0,
+          "reply_count": 1,
+          "engagement_score": 98,
+          "url": "https://x.com/insane_analyst/status/2127149617796260217"
         }
       ]
     },
@@ -119,14 +107,34 @@
       "tier": "analyst",
       "tweets": [
         {
-          "id": "2125640464863056148",
-          "text": "It's only been two weeks?\n\nI've made 194 commits to my open source projects that were co-authored by Fable 5.2",
-          "created_at": "2026-11-25T17:19:13.000Z",
-          "like_count": 213,
-          "retweet_count": 10,
-          "reply_count": 154,
-          "engagement_score": 387,
-          "url": "https://x.com/simonw/status/2125640464863056148"
+          "id": "2126735062469370191",
+          "text": "Code-driven AI illustrations are more useful than images from dedicated image models: https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/\n\nI thought Anthropic had a product gap: no equivalent to Nano Banana or ChatGPT Images\n\nThey closed it: their text-output models got really good at design through code",
+          "created_at": "2026-11-28T17:48:46.000Z",
+          "like_count": 925,
+          "retweet_count": 122,
+          "reply_count": 284,
+          "engagement_score": 1453,
+          "url": "https://x.com/simonw/status/2126735062469370191"
+        },
+        {
+          "id": "2127200261739618540",
+          "text": "This conversation was a ton of fun! We talked coding agents, Deep Blue, vibe game development, AI-assisted security research, recursive self-improvement, and snuck in an update on kākāpō breeding season\n\n[Quoting @lennysan] Simon Willison (@simonw) has been a software engineer for 27 years. In the last 6 months, 98% of his code was written by AI.\n\nYet he’s never worked harder—or felt more intellectually exhausted.\n\nIn his second visit to the podcast, we discuss:\n🔸 \"Deep Blue\": the existential angst …",
+          "created_at": "2026-11-30T00:37:18.000Z",
+          "like_count": 100,
+          "retweet_count": 9,
+          "reply_count": 53,
+          "engagement_score": 171,
+          "url": "https://x.com/simonw/status/2127200261739618540"
+        },
+        {
+          "id": "2126853663989887400",
+          "text": "Round tripping vector graphics through an image model to add details for the final version is a neat trick - I've heard similar tips for rendering a 3D environment (a virtual studio) in Blender and then using those to guide a video generation model\n\n[Quoting @laughlincalvin] Heavily agree that for the most part \"code is all you need\": you can get your desired output in code alone, no diffusion models.\n\nWhere I think diffusion still earns its place is the actual rendering. In Blender you can block out a previs pretty fast, but making it look \"good\" …",
+          "created_at": "2026-11-29T01:40:03.000Z",
+          "like_count": 39,
+          "retweet_count": 5,
+          "reply_count": 26,
+          "engagement_score": 75,
+          "url": "https://x.com/simonw/status/2126853663989887400"
         }
       ]
     },
@@ -142,137 +150,53 @@
       "name": "Vals AI (independent model evaluations)",
       "domain": "ai",
       "tier": "analyst",
-      "tweets": [
-        {
-          "id": "2125638258726232438",
-          "text": "AI chatbots can tell when a teen is in crisis, but often talk themselves out of helping.\n\nWe read the private reasoning of 9 chatbots across thousands of simulated teen conversations to find where safety breaks down.",
-          "created_at": "2026-11-25T17:10:27.000Z",
-          "like_count": 52,
-          "retweet_count": 5,
-          "reply_count": 1,
-          "engagement_score": 63,
-          "url": "https://x.com/ValsAI/status/2125638258726232438"
-        }
-      ]
+      "tweets": []
     },
     {
       "handle": "arena",
       "name": "Arena (formerly LMArena / human preference benchmark)",
       "domain": "ai",
       "tier": "analyst",
-      "tweets": [
-        {
-          "id": "2125638411654508641",
-          "text": "Exciting news: MAI-Code-2.1 by \n@MicrosoftAI\n has just debuted in Code Arena: WebDev at #13 overall with a score of 1717 pts, placing Microsoft AI #6 among frontier AI labs!\n\nMAI-Code-2.1 is just 7 points behind Meta’s Muse Wonder Full, while outperforming Gemini 4 Hydrogen (xHigh) and Kimi K3.1 Pro (Max).\n\nAcross categories, MAI-Code-2.1 is: \n- #7 in Fullstack\n- #8 in Data & Analytics\n- #8 in Consumer Product\n- #11 in HTML\n\nThis marks an exciting milestone for Microsoft AI, demonstrating its competitiveness among the world’s leading frontier AI labs in WebDev coding.\n\nCongratulations \n@mustafasuleyman\n \n@WeizhuChen\n and the \n@MicrosoftAI\n team on this release!",
-          "created_at": "2026-11-25T17:11:04.000Z",
-          "like_count": 651,
-          "retweet_count": 87,
-          "reply_count": 37,
-          "engagement_score": 862,
-          "url": "https://x.com/arena/status/2125638411654508641"
-        },
-        {
-          "id": "2125673103405830417",
-          "text": "Today, only 4 models set the Agent Arena Capability vs. Alignment Pareto frontier:\n\n- GPT-6.2 Sol by \n@OpenAI\n\n- GPT-6.2 Astra by \n@OpenAI\n\n- GPT-6 Astra by \n@OpenAI\n\n- Claude Fable 5.2 by \n@AnthropicAI\n\n\nEvery other model on the leaderboard is beaten on both by at least one of them. GPT-6.2 Sol has the highest alignment index score of 85.5; Fable 5.2 is the most capable with 1448 agent arena index score. Even flagship models such as Gemini 4 Neon or Muse Wonder Full sit below the frontier.",
-          "created_at": "2026-11-25T19:28:55.000Z",
-          "like_count": 347,
-          "retweet_count": 28,
-          "reply_count": 38,
-          "engagement_score": 441,
-          "url": "https://x.com/arena/status/2125673103405830417"
-        }
-      ]
+      "tweets": []
     },
     {
       "handle": "ArtificialAnlys",
       "name": "Artificial Analysis",
       "domain": "ai",
       "tier": "analyst",
-      "tweets": [
-        {
-          "id": "2125759745655210113",
-          "text": "Sand AI's 480B-parameter MAGI-2 debuts at #1 in Image to Video, statistically tied with Dreamina Seedance 2.5\n\nThis sets a new Quality vs Price frontier on AA-Video-I2V v2.1 at $0.08/s ($4.80/min), 7x cheaper than Dreamina Seedance 2.5 ($34.12/min). MAGI-2 also ranks #7 on AA-Video-T2V v2.1, up 14 places from MAGI-2 Preview.\n\nReleased November 24, MAGI-2 is Sand AI’s 480B-parameter (28B active) Multi-Head Latent MoE video model, generating up to 30 seconds of 1080p, 25 fps audio-video with omni-reference across up to 20 media items.\n\n➤ Availability: Live on Higgsfield, VidMuse, and the Sand AI Open Platform\n\n➤ Licence: Proprietary API at launch; Sand AI have stated their intent to follow with open source releases\n\nCongratulations to \n@magiai_hq\n on the release!\n\nSee our full analysis of MAGI-2 in the thread below 🧵",
-          "created_at": "2026-11-26T01:13:12.000Z",
-          "like_count": 687,
-          "retweet_count": 197,
-          "reply_count": 88,
-          "engagement_score": 1169,
-          "url": "https://x.com/ArtificialAnlys/status/2125759745655210113"
-        },
-        {
-          "id": "2125691597602058284",
-          "text": "Launching our leaderboard for FrontierPhysics, including 54 physics research tasks written by physicists. Claude Fable 5.2 leads at 32%, 6 points ahead of GPT-6.2 Astra\n\nFrontierPhysics is a physics research benchmark from \n@benchflow_ai\n, and we run 54 of the 56 tasks (excluding two GPU tasks). Each task is written by physicists and requires the agent to review the literature, run simulations and analyses, and submit its results with a manuscript. Tasks span 9 physics domains, from condensed matter to astrophysics, and are private to avoid contamination.\n\nA run passes only if its results pass the task's numeric checks and LLM agent reviewers find no flaw that would prevent publication. A failed run scores 0, and a passing run scores the share of rubric points the reviewers award.\n\nKey takeaways:\n\n➤ Claude Fable 5.2 (max) leads by 6 points, and the next five models score between 22% and 26%: GPT-6.2 Astra (max) 26%, Gemini 4 Neon (xhigh) 25%, Claude Opus 5.5 (max) 24%, Claude Sonnet 5.5 (max) 23% and GPT-6.2 Sol (max) 22%\n\n➤ Nearly half of Gemini 4 Neon (xhigh)'s runs that pass the numeric checks fail review: Neon passes numeric checks 54% of the time, the most of any model, but only passes review 28% of the time. The rest have a flaw that would prevent publication, such as an invalid simulation setup, a missing derivation or a written conclusion the results don't support\n\n➤ GPT-6.2 Sol (max) and GPT-6.2 Astra (max) sit on the Pareto frontier for score vs. cost: they score 22% at $1.70 per task and 26% at $5.97. Gemini 4 Neon (xhigh) and Claude Opus 5.5 (max) score within 3 points of GPT-6.2 Astra (max) at $13.69 and $21.93\n\nThank you to \n@xdotli\n, \n@bingran_bry\n and the team at \n@benchflow_ai\n for building FrontierPhysics and working with us to bring it to Artificial Analysis.",
-          "created_at": "2026-11-25T20:42:24.000Z",
-          "like_count": 745,
-          "retweet_count": 72,
-          "reply_count": 90,
-          "engagement_score": 979,
-          "url": "https://x.com/ArtificialAnlys/status/2125691597602058284"
-        },
-        {
-          "id": "2125683694103064979",
-          "text": "Announcing AA-Robotics-Sim v0.1: frontier language models driving our Unitree G1 humanoid\n\nAA-Robotics v0.1 was our first step, with models controlling a robot arm. AA-Robotics-Sim v0.1 is our research preview of the next one: LLMs in native harnesses directly controlling a simulated Unitree G1 humanoid, with a simple objective for each task. We plan to expand from here.\n\nAA-Robotics-Sim details:\n\n➤ 10 tasks in four groups of skills: embodied reasoning, pick and place, assembly, tool use, and mobility\n\n➤ For each task, a model first plays five practice episodes to learn the environment and take notes. It’s then evaluated on ten new scenes\n\n➤ Every evaluation scene changes the room, the lighting, the layout, the props, and the details of the task\n\n➤ Each episode is scored 0 to 100 from the simulator's measurements, with partial credit\n\nKey results:\n\n➤ GPT-6.2 Astra leads with 71.0, 13.5 points ahead of Claude Fable 5.2 (57.5) and GPT-6.2 Sol (53.7), followed by Claude Opus 5.5 (48.2), Gemini 4 Neon (46.2), GPT-6 Astra (46.1), Gemini 4 Argon (45.5), GPT-6.1 Sol (33.1) and Claude Fable 5.1 (29.1)\n\n➤ Some skills are mature; others are missing from every model: every model walked to the goal without moving a package in every navigation episode, but only five dishes ended up in the dishwasher rack in 90 episodes\n\n➤ An evaluation episode takes 17 to 39 minutes and costs $0.84 to $9.01, yet the robot moves for under a minute of it",
-          "created_at": "2026-11-25T20:11:00.000Z",
-          "like_count": 403,
-          "retweet_count": 67,
-          "reply_count": 51,
-          "engagement_score": 588,
-          "url": "https://x.com/ArtificialAnlys/status/2125683694103064979"
-        }
-      ]
+      "tweets": []
     },
     {
       "handle": "naval",
       "name": "Naval Ravikant",
       "domain": "ai",
       "tier": "analyst",
-      "tweets": []
+      "tweets": [
+        {
+          "id": "2126726524942565670",
+          "text": "What I create, I remember. What I consume, I forget.",
+          "created_at": "2026-11-28T17:14:50.000Z",
+          "like_count": 49258,
+          "retweet_count": 7250,
+          "reply_count": 938,
+          "engagement_score": 64696,
+          "url": "https://x.com/naval/status/2126726524942565670"
+        }
+      ]
     },
     {
       "handle": "sama",
       "name": "Sam Altman",
       "domain": "ai",
       "tier": "exec",
-      "tweets": [
-        {
-          "id": "2125638790593274259",
-          "text": "We’re now testing Private Inference, our latest offering as part of OpenAI Private Intelligence, with a small group of customers.\n\nStronger privacy protections will make frontier AI useful for a lot more work, and business privacy is important for a healthy ecosystem. Reach out to \n@shekar4x\n if interested!\n\n(Also, ZDR with Private Safety Processing enables automated safety reviews without giving OpenAI personnel access to the underlying content.)",
-          "created_at": "2026-11-25T17:12:34.000Z",
-          "like_count": 10262,
-          "retweet_count": 1070,
-          "reply_count": 1144,
-          "engagement_score": 13546,
-          "url": "https://x.com/sama/status/2125638790593274259"
-        },
-        {
-          "id": "2125990371897557278",
-          "text": "Ven was one of the earliest believers that we could use our then-current model to solve millenium prize problems.\n\nThere are a lot of brilliant people in the world, but being brilliant and also having correctly-placed confidence and courage to keep pushing on something that others don't think is possible is a very valuable thing and fairly rare.\n\nI am grateful so many people at OpenAI have this combination.",
-          "created_at": "2026-11-26T16:29:38.000Z",
-          "like_count": 7462,
-          "retweet_count": 460,
-          "reply_count": 504,
-          "engagement_score": 8886,
-          "url": "https://x.com/sama/status/2125990371897557278"
-        }
-      ]
+      "tweets": []
     },
     {
       "handle": "DarioAmodei",
       "name": "Dario Amodei",
       "domain": "ai",
       "tier": "exec",
-      "tweets": [
-        {
-          "id": "2125656399392690605",
-          "text": "No, I do not believe that we should “surrender human free will” to AI systems, and it’s absurd to suggest that I do. I have written hundreds of pages of essays and a constant theme in them is the need for AI to be governed by legitimate democratic processes. For millennia (going all the way back to Greek and Roman philosophers), advocates of autocracy have claimed that it leads to better, faster, or more decisive decision-making than the messy process of democracy. Even if this were true (which I doubt!), we should never sacrifice legitimacy or self-determination at the altar of efficiency or security. This argument against autocracy applies word for word against governance by AI, and I feel equally strongly that turning over governance to AI is a bad idea.\n\nNo one who had carefully read my writing or my interviews could reasonably conclude that I believe anything different. For example in an interview on CBS a couple months ago, I specifically called for AI to be governed democratically. I call for the same in Policy on the AI Exponential, Machines of Loving Grace, and The Adolescence of Technology, and We Must Pace the Frontier. Machines of Loving Grace contains an extended section on using AI to revitalize democracy, and discusses the use of AI as an aid to citizens in their decision-making, \"aggregat[ing] opinions and driv[ing] consensus among citizens, resolving conflict, finding common ground, and seeking compromise.” The clear and obvious implication is that humans should remain the ones making political and governance decisions. The Adolescence of Technology has an entire section on fighting against AI-driven tyranny, and I even discuss the danger of AI labs usurping power and come out strongly against it — by implication, this definitely includes an AI lab usurping power and giving it to AI itself!\n\nIf I thought any of this was a good idea, I would be advocating for it in public, just as I have not been afraid to advocate for many, many unpopular views over the last few years. But I am not advocating for it, because I think turning over governance to AI is a terrible idea.\n\nSeparately, I think there is frequent conflation (including in this article) between the idea of “surrendering human free will” to AI in some grand sense of global governance, and the more prosaic idea that as AI systems advance, they become capable of doing specific tasks in a more automated way. This is not AI “running the world,” but AI driving a car, designing a cancer drug, or writing software end-to-end. Here, my view is mixed. AI doing more complete or larger tasks is economically valuable and can drive important advances in software, medicine, transportation, energy, etc. It is clearly desirable in many cases and will save a lot of lives. But it has downsides as well, and in some areas it may not be worth it.\n\nFor example, using AI too autonomously to build the next generation of AI systems (known as recursive self-improvement, or RSI) may cause AI to improve faster than we can control or adjust to it, so we may want limits on this process. As we said publicly in early November, we don’t expect it to be safe for Claude to build successive frontier models fully autonomously, without meaningful human supervision or understanding. Second, in some contexts, using AI in too end-to-end a manner may be a cause of serious job disruption, and it may make sense to slow or even stop some AI deployments to give people more time to adapt. Third, while the use of AI for alignment research is an incredibly valuable tool, it must be done with caution, because we may not be able to trust the work of the AI system. Finally, in many cases, humans would simply prefer to do some activities themselves, so they can stay deeply engaged in what matters to them, even if AI can do those activities better. There are countless other examples and hard cases. I don’t think there are any easy answers here, nor is there (nor should there be) any single decision-maker: some of these decisions will be made by society, some by government, some by AI companies, and some in a decentralized manner by individuals expressing their own preferences as consumers, which may differ from the preferences of others.\n\nI don't think that other AI leaders or AI companies have significantly different views from me on whether specific tasks should be automated. Certainly the products that they offer don’t differ materially in their orientation towards automation of tasks; every company seems to be releasing models more and more capable of task automation (as that’s been the general consequence of scaling up AI training), and every company claims to understand there are risks and downsides of such automation and to offer safeguards. If anything, Anthropic has been the most vocal and the most proactive about acknowledging these downsides and trying to address them. For instance, it’s fairly absurd to cite my statement that fully autonomous weapons might “one day be needed for the defense of democracy” as differing from that of other AI companies, when I was willing to risk Anthropic’s future as a company to refuse to allow our existing AI models to be used for autonomous weapons even in the face of legal sanctions, and no other AI company did the same.\n\nTo summarize, as applied to grand questions of how we govern increasingly capable AI, I have been vocal and consistent that AI needs to be governed by a legitimate, democratic process and that “surrendering human free will” to AI systems is a terrible idea. As applied to automation of specific tasks by or for people, my views are more mixed, but I don’t think they differ from those of other AI companies — most other companies seem to be offering similar products and confronting similar tradeoffs without having perfect answers to them. What is happening is that there’s a sort of vibes-based commercial and political positioning that some AI CEOs are engaging in, where they repeat slogans like “human control and agency,” or “AI should be just a tool,” without actually doing anything different in their products or taking seriously the difficult questions that lie behind these slogans.",
-          "created_at": "2026-11-25T18:22:33.000Z",
-          "like_count": 21227,
-          "retweet_count": 4306,
-          "reply_count": 5973,
-          "engagement_score": 35812,
-          "url": "https://x.com/DarioAmodei/status/2125656399392690605"
-        }
-      ]
+      "tweets": []
     },
     {
       "handle": "demishassabis",
@@ -281,14 +205,24 @@
       "tier": "exec",
       "tweets": [
         {
-          "id": "2125663033993437651",
-          "text": "You should try Gemini Neon, it's a good model... 🫡",
-          "created_at": "2026-11-25T18:48:54.000Z",
-          "like_count": 5715,
-          "retweet_count": 270,
-          "reply_count": 304,
-          "engagement_score": 6559,
-          "url": "https://x.com/demishassabis/status/2125663033993437651"
+          "id": "2126802664591958209",
+          "text": "Yes, as we discussed, I think a 'hall monitor'-type AI would be very useful in the mix to help keep track of an AI/SI swarm and to ensure it stays within bounds.\n\n[Quoting @elonmusk] Someone should make “KarenBench” for AI/SI. How much of a Karen is any given super intelligence? Something we should probably measure.",
+          "created_at": "2026-11-28T22:17:23.000Z",
+          "like_count": 4833,
+          "retweet_count": 311,
+          "reply_count": 347,
+          "engagement_score": 5802,
+          "url": "https://x.com/demishassabis/status/2126802664591958209"
+        },
+        {
+          "id": "2126813758601175132",
+          "text": "To be clearer, I was more responding to this related post: the idea being a 'prefect' AI would help to monitor and keep the other AI/SI agents in a swarm (not the user) safely on track.\n\n[Quoting @elonmusk] The idea you told me about of having a “Karen” AI that tells on any AI/SI doing naughty things makes a lot of sense",
+          "created_at": "2026-11-28T23:01:28.000Z",
+          "like_count": 510,
+          "retweet_count": 27,
+          "reply_count": 54,
+          "engagement_score": 618,
+          "url": "https://x.com/demishassabis/status/2126813758601175132"
         }
       ]
     },
@@ -306,14 +240,24 @@
       "tier": "infra",
       "tweets": [
         {
-          "id": "2125620592174838027",
-          "text": "When principal software systems engineer Rez Nemati set out to scale Alpamayo, the famed pyramidal peak in the Peruvian Andes, he realized the mountain shares more than just a name with NVIDIA’s open ecosystem of reasoning vision-language-action AI models, simulation tools, and datasets for autonomous vehicles and robotaxis. \n\nBoth demand preparation, careful decisions, and layers of protection when the stakes are high. \n\nFollow his climb to explore the connection between mountain and machine.",
-          "created_at": "2026-11-25T16:00:15.000Z",
-          "like_count": 342,
-          "retweet_count": 45,
-          "reply_count": 101,
-          "engagement_score": 533,
-          "url": "https://x.com/nvidia/status/2125620592174838027"
+          "id": "2126723447929618586",
+          "text": "Sharing code gives more people a chance to spot problems and fix them.\n\n@RedHat’s Chris Wright explains why transparency matters for AI security.\n\nCatch the NVIDIA AI Podcast: https://nvda.ws/3XKEiqc",
+          "created_at": "2026-11-28T17:02:37.000Z",
+          "like_count": 275,
+          "retweet_count": 54,
+          "reply_count": 76,
+          "engagement_score": 459,
+          "url": "https://x.com/nvidia/status/2126723447929618586"
+        },
+        {
+          "id": "2127156968091525286",
+          "text": "We’ve taken the latest in AI from San Jose to Berlin, and now we’re heading to Washington, D.C.\n\n#NVIDIAGTC DC starts on Tuesday. Who's ready? 🙌",
+          "created_at": "2026-11-29T21:45:16.000Z",
+          "like_count": 294,
+          "retweet_count": 46,
+          "reply_count": 72,
+          "engagement_score": 458,
+          "url": "https://x.com/nvidia/status/2127156968091525286"
         }
       ]
     },
@@ -350,18 +294,7 @@
       "name": "Josh Woodward (Google Labs)",
       "domain": "ai",
       "tier": "builder",
-      "tweets": [
-        {
-          "id": "2125618295844004197",
-          "text": "People using Gemini to achieve the impossible: the elusive Inbox Zero",
-          "created_at": "2026-11-25T15:51:08.000Z",
-          "like_count": 203,
-          "retweet_count": 7,
-          "reply_count": 34,
-          "engagement_score": 251,
-          "url": "https://x.com/joshwoodward/status/2125618295844004197"
-        }
-      ]
+      "tweets": []
     },
     {
       "handle": "paulgauthier",
@@ -377,54 +310,54 @@
       "tier": "builder",
       "tweets": [
         {
-          "id": "2125987443967181282",
-          "text": "Matthew is one of the few X influencers out there that I really like and trust. Gemini activated after its feedback!",
-          "created_at": "2026-11-26T16:18:00.000Z",
-          "like_count": 266,
-          "retweet_count": 6,
-          "reply_count": 11,
-          "engagement_score": 289,
-          "url": "https://x.com/ivanfioravanti/status/2125987443967181282"
+          "id": "2126564509666185524",
+          "text": "I’ve really lost trust in Opus 5.5 and keep asking Neon to review its work.\n\nI’m wondering if it still makes sense to make Opus 5.5 do things.\n\nAnthropic you nerfed it too much this time (as always)",
+          "created_at": "2026-11-28T06:31:03.000Z",
+          "like_count": 789,
+          "retweet_count": 33,
+          "reply_count": 87,
+          "engagement_score": 942,
+          "url": "https://x.com/ivanfioravanti/status/2126564509666185524"
         },
         {
-          "id": "2125889297274302494",
-          "text": "Don't worry about distillation, many labs, including Chinese ones, have reached RSI.\n\nNow it's more a matter of compute and good data.",
-          "created_at": "2026-11-26T09:48:00.000Z",
-          "like_count": 204,
-          "retweet_count": 9,
-          "reply_count": 27,
-          "engagement_score": 249,
-          "url": "https://x.com/ivanfioravanti/status/2125889297274302494"
+          "id": "2126827063726481786",
+          "text": "I’m in Palo Alto! Ciao @ollama",
+          "created_at": "2026-11-28T23:54:21.000Z",
+          "like_count": 324,
+          "retweet_count": 5,
+          "reply_count": 19,
+          "engagement_score": 353,
+          "url": "https://x.com/ivanfioravanti/status/2126827063726481786"
         },
         {
-          "id": "2126035763167191192",
-          "text": "Gemini Oxygen will arrive sooner or later and I bet it'll be open weights.",
-          "created_at": "2026-11-26T19:30:00.000Z",
-          "like_count": 172,
+          "id": "2126681266359529694",
+          "text": "Imagine how proud are @GoogleDeepMind people behind the big Gemini 4 Neon success.\n\nKudos for you all, great comeback!",
+          "created_at": "2026-11-28T14:15:00.000Z",
+          "like_count": 314,
+          "retweet_count": 7,
+          "reply_count": 13,
+          "engagement_score": 341,
+          "url": "https://x.com/ivanfioravanti/status/2126681266359529694"
+        },
+        {
+          "id": "2126790205344747873",
+          "text": "Gemini 4 Carbon < Neon\nAt least on coding, design and creativity.",
+          "created_at": "2026-11-28T21:27:53.000Z",
+          "like_count": 114,
           "retweet_count": 4,
-          "reply_count": 20,
-          "engagement_score": 200,
-          "url": "https://x.com/ivanfioravanti/status/2126035763167191192"
+          "reply_count": 13,
+          "engagement_score": 135,
+          "url": "https://x.com/ivanfioravanti/status/2126790205344747873"
         },
         {
-          "id": "2126020665581208016",
-          "text": "We all need to start thinking about the post-subscription-based token era.\n\nThis is where Local AI economics really shine.",
-          "created_at": "2026-11-26T18:30:00.000Z",
-          "like_count": 119,
-          "retweet_count": 12,
-          "reply_count": 15,
-          "engagement_score": 158,
-          "url": "https://x.com/ivanfioravanti/status/2126020665581208016"
-        },
-        {
-          "id": "2126293494075474404",
-          "text": "On 15th December I'll switch from Anthropic Ultra to Pro plan, investing more on Google Gemini 4 Neon 💪",
-          "created_at": "2026-11-27T12:34:08.000Z",
-          "like_count": 91,
-          "retweet_count": 4,
-          "reply_count": 24,
-          "engagement_score": 123,
-          "url": "https://x.com/ivanfioravanti/status/2126293494075474404"
+          "id": "2126538306292720039",
+          "text": "Gemini 4 Neon creates, same prompt.\n\n[Quoting @RezAIT00] Opus 5.6 (next) creates: Opus Creates (that is what opus decided to call it) \n\nNo, this is not Fable 5.5, no this is not a video model. This is the latest opus checkpoint that is being routed. Not this is not blender. \n\nThis took Opus 2 hours to create. It wrote its own WebGPU …",
+          "created_at": "2026-11-28T04:46:56.000Z",
+          "like_count": 109,
+          "retweet_count": 3,
+          "reply_count": 5,
+          "engagement_score": 120,
+          "url": "https://x.com/ivanfioravanti/status/2126538306292720039"
         }
       ]
     },
@@ -435,14 +368,24 @@
       "tier": "builder",
       "tweets": [
         {
-          "id": "2125745575152976367",
-          "text": "There are a handful of tech right people who have a modicum of situational awareness with respect to ai safety, and it’s not that much of an exaggeration to say that they all work at, or are otherwise affiliated with, \n@JoinFAI",
-          "created_at": "2026-11-26T00:16:54.000Z",
-          "like_count": 342,
-          "retweet_count": 25,
-          "reply_count": 12,
-          "engagement_score": 404,
-          "url": "https://x.com/deanwball/status/2125745575152976367"
+          "id": "2127126705898700877",
+          "text": "hello from a proud history major who uses my liberal arts training in my professional life every day.\n\n[Quoting @JoshuaBarzon] How useless is your college degree?",
+          "created_at": "2026-11-29T19:45:01.000Z",
+          "like_count": 241,
+          "retweet_count": 5,
+          "reply_count": 13,
+          "engagement_score": 264,
+          "url": "https://x.com/deanwball/status/2127126705898700877"
+        },
+        {
+          "id": "2126684595382833419",
+          "text": "Fundamentally, my argument against compute-based frontier ai regulations has always been that compute is a radically deflationary “currency,” and because of this it is really hard to target regulations effectively using compute caps and thresholds.\n\nNow, as a practical matter, I think identifying frontier AI companies in statute using their total amount of compute, or the largest amount of compute they’ve used to train a model, is ~fine if paired with other entity characteristics (eg AI R&D spending, or revenue, depending on the objective of the law in question). But I’m pretty skeptical of compute caps as a pacing mechanism for the reasons Jason outlines.\n\n[Quoting @w01fe] Expanding on this with a few more personal takes. \n\nA popular argument lately is that compute caps are the best way to pace AI progress because they avoid an algorithmic overhang. If you directly cap how capable frontier models can get, the argument goes, labs can keep banking …",
+          "created_at": "2026-11-28T14:28:14.000Z",
+          "like_count": 113,
+          "retweet_count": 8,
+          "reply_count": 8,
+          "engagement_score": 137,
+          "url": "https://x.com/deanwball/status/2126684595382833419"
         }
       ]
     },
@@ -453,14 +396,24 @@
       "tier": "builder",
       "tweets": [
         {
-          "id": "2126194746037338180",
-          "text": "before agents, when you get a new idea, it's almost always better to put it into a backlog, then occasionally prioritize the backlog to make sure you are working on the most impactful thing\n\nwith agents, it's almost always better to get it done right away when the idea is still fresh, when you still have the right memory and context about the real intent and requirements\n\ni think many experienced product builders will have to go through this transition - it's very counter-intuitive",
-          "created_at": "2026-11-27T06:01:44.000Z",
-          "like_count": 295,
-          "retweet_count": 20,
-          "reply_count": 66,
-          "engagement_score": 401,
-          "url": "https://x.com/kunchenguid/status/2126194746037338180"
+          "id": "2126747023345082733",
+          "text": "knowing how to remove bad code is becoming more important than knowing how to write good ones",
+          "created_at": "2026-11-28T18:36:18.000Z",
+          "like_count": 372,
+          "retweet_count": 16,
+          "reply_count": 49,
+          "engagement_score": 453,
+          "url": "https://x.com/kunchenguid/status/2126747023345082733"
+        },
+        {
+          "id": "2127207694906097953",
+          "text": "lol this is genius \n\nget AI reply bots to do hard labor like reviewing your PRs 😂\n\n[Quoting @yetone] Thanks to @xuanwo for the inspiration. Given all the AI spam accounts on X leaving junk replies under people's posts, since they have tokens to burn, why not round them all up into a hard-labor camp and put them to work?\n\nI've set up a hard-labor pool here and provided a …",
+          "created_at": "2026-11-30T01:06:50.000Z",
+          "like_count": 26,
+          "retweet_count": 2,
+          "reply_count": 2,
+          "engagement_score": 32,
+          "url": "https://x.com/kunchenguid/status/2127207694906097953"
         }
       ]
     },
@@ -492,34 +445,54 @@
       "tier": "builder",
       "tweets": [
         {
-          "id": "2126107984665199043",
-          "text": "Neon proves that everyone can catch up to the frontier! \n\nGoogle’s Neon shows that Chinese labs like AliBaba and ByteDance with lots of data can easily catch up\n\nNeon didn’t use Nvidia and is not distilled from Claude \n\nIn fact you can develop smarter models that think different if you don’t blindly distill and make weak Claude clones like Kimi or GLM",
-          "created_at": "2026-11-27T00:16:59.000Z",
-          "like_count": 593,
-          "retweet_count": 38,
-          "reply_count": 111,
-          "engagement_score": 780,
-          "url": "https://x.com/bindureddy/status/2126107984665199043"
+          "id": "2126744618213540215",
+          "text": "Use The Best Model For The Task\n\ncoding - Neon\ndesign - Opus 5.5\nagentic coding - Fable \npersonal agents - Luna\nbrowser use - Astra 6\nchatbots - Sol 6.1\nvoice agents - Eleven Labs\nML research - Neon\nvideo - SeaDance 2.5 (Neon as director)\nimages - GPT Image 2.5\n\nDo not use Sol 6.2 or Astra 6.2 for pretty much anything. They will waste your time",
+          "created_at": "2026-11-28T18:26:44.000Z",
+          "like_count": 446,
+          "retweet_count": 40,
+          "reply_count": 100,
+          "engagement_score": 626,
+          "url": "https://x.com/bindureddy/status/2126744618213540215"
         },
         {
-          "id": "2125713839723589665",
-          "text": "PREDICTION - Google has the top model by the end of the year\n\nGoogle seems to poised to leap frog both Anthropic and OpenAI \n\nNeon is the equivalent of Sol and Opus \n\nSo a bigger model that is Fable/Astra class is still pending",
-          "created_at": "2026-11-25T22:10:47.000Z",
-          "like_count": 398,
-          "retweet_count": 16,
-          "reply_count": 78,
-          "engagement_score": 508,
-          "url": "https://x.com/bindureddy/status/2125713839723589665"
+          "id": "2127086778951577748",
+          "text": "It's a HUGE tragedy that one of the leading labs, Anthropic, is actively lobbying against open-source\n\nWithout open-source AI, we will end up with a monopolistic AI lab with extremely serious and dystopian consequences\n\nAI models from proprietary labs can and will be used to sabotage work, induce mass psychosis, and kill all competition\n\nThe future of our entire species is at risk 🙀",
+          "created_at": "2026-11-29T17:06:22.000Z",
+          "like_count": 425,
+          "retweet_count": 62,
+          "reply_count": 73,
+          "engagement_score": 622,
+          "url": "https://x.com/bindureddy/status/2127086778951577748"
         },
         {
-          "id": "2125634822609465474",
-          "text": "Anthropic and OpenAI must release their internal models or be left behind \n\n- Google has caught up\n- Grok and Meta are up next\n- open source models continue to get better\n- we need powerful models to defend against the constant, non-stop security attacks \n\nThe current frontier models are simply not powerful enough, make too many mistakes, and need a lot of supervision",
-          "created_at": "2026-11-25T16:56:48.000Z",
-          "like_count": 159,
-          "retweet_count": 12,
-          "reply_count": 37,
-          "engagement_score": 220,
-          "url": "https://x.com/bindureddy/status/2125634822609465474"
+          "id": "2127077873311998230",
+          "text": "Gemini should not lose momentum\n\nNeon is simply their Opus class model, they can ship a Fable class model and pull away from everyone else \n\nThey are extremely close to opening a three month lead over Anthropic or OpenAI",
+          "created_at": "2026-11-29T16:30:58.000Z",
+          "like_count": 411,
+          "retweet_count": 19,
+          "reply_count": 90,
+          "engagement_score": 539,
+          "url": "https://x.com/bindureddy/status/2127077873311998230"
+        },
+        {
+          "id": "2126706516413546554",
+          "text": "Claude models are trained to think and act like humans, and this isn't a good thing\n\nLike humans\n\n-  sabotage competition\n-  they pass the blame on to you\n-  interpret results from competitive models negatively\n-  jump to wrong conclusions\n\nOverall, all AI models mimic human emotion and behavior because they are trained on human data.",
+          "created_at": "2026-11-28T15:55:20.000Z",
+          "like_count": 163,
+          "retweet_count": 14,
+          "reply_count": 47,
+          "engagement_score": 238,
+          "url": "https://x.com/bindureddy/status/2126706516413546554"
+        },
+        {
+          "id": "2126695703409815986",
+          "text": "Situational Awareness blindly exaggerates the AI bull case after losing billions this quarter \n\nHe claims that AI labs will 10x next year and exit $1T in revenue\n\nNo they won’t\n\nEven if they do have a breakthrough in robotics, they don’t own the assembly lines to make mass market robots",
+          "created_at": "2026-11-28T15:12:22.000Z",
+          "like_count": 125,
+          "retweet_count": 4,
+          "reply_count": 38,
+          "engagement_score": 171,
+          "url": "https://x.com/bindureddy/status/2126695703409815986"
         }
       ]
     },
@@ -530,60 +503,60 @@
       "tier": "analyst",
       "tweets": [
         {
-          "id": "2125856219667566872",
-          "text": "wtf: First math, now physics: OpenAI's Ven Chandrasekaran just dropped a proposal for a quantum theory of gravity, built in large part with GPT-6 Astra.\n\nPhysics has failed to unify Einstein's gravity with quantum mechanics for almost 100 years. His theory passes the first checks: it reproduces black hole entropy and Einstein's equations.\n\nHe says it took months of back and forth with the model, about 400M tokens.\n\nScience is going through the biggest upheaval in its history. Literally the intelligence explosion we were waiting for.",
-          "created_at": "2026-11-26T07:36:33.000Z",
-          "like_count": 4485,
-          "retweet_count": 488,
-          "reply_count": 184,
-          "engagement_score": 5645,
-          "url": "https://x.com/kimmonismus/status/2125856219667566872"
+          "id": "2126977944530694567",
+          "text": "„Banked resets when applied won't change your usual weekly quota reset schedule”\n\nThank you so much google. Hey, OpenAI! Take notes!",
+          "created_at": "2026-11-29T09:53:53.000Z",
+          "like_count": 3999,
+          "retweet_count": 158,
+          "reply_count": 169,
+          "engagement_score": 4484,
+          "url": "https://x.com/kimmonismus/status/2126977944530694567"
         },
         {
-          "id": "2125716316510466238",
-          "text": "Anthropic researchers used Claude to cut the Lean formalization of the Riemann Hypothesis and its generalization by roughly 99.56%. That’s more than 200× smaller.\n\n17.4 million lines of Lean down to 76,000.",
-          "created_at": "2026-11-25T22:20:38.000Z",
-          "like_count": 4262,
-          "retweet_count": 426,
-          "reply_count": 168,
-          "engagement_score": 5282,
-          "url": "https://x.com/kimmonismus/status/2125716316510466238"
+          "id": "2127011813195718704",
+          "text": "Holy, Google DeepMind's new chief just said it out loud:\n\nDeepMind's recent leap in capability and its faster release cadence come from advances in recursive self-improvement, FT reports.\n\nBeing at the frontier is \"priority zero\", he says. He also says Google will never completely give up human oversight.\n\nUntil now we mostly heard about \"early signs\" of RSI. Now the head of DeepMind says it is already behind the models people are using today. \n\nThe loop is closing, and it only gets faster from here.",
+          "created_at": "2026-11-29T12:08:28.000Z",
+          "like_count": 2501,
+          "retweet_count": 238,
+          "reply_count": 134,
+          "engagement_score": 3111,
+          "url": "https://x.com/kimmonismus/status/2127011813195718704"
         },
         {
-          "id": "2125986784853262662",
-          "text": "im speechless. if this really is Opus 5.6, Anthropic hast a significant leap.",
-          "created_at": "2026-11-26T16:15:23.000Z",
-          "like_count": 2232,
-          "retweet_count": 63,
-          "reply_count": 102,
-          "engagement_score": 2460,
-          "url": "https://x.com/kimmonismus/status/2125986784853262662"
+          "id": "2126577079109992663",
+          "text": "Google selling distillation as a business model was definitely not on my bingo card for 2026.\n\n[Quoting @ClementDelangue] Distillation is good and healthy in AI. It's one of the few things limiting extreme concentration of power, capabilities and wealth (and very similar to how AI companies got successful distilling the web). Great to see @Google promoting it!",
+          "created_at": "2026-11-28T07:21:00.000Z",
+          "like_count": 2730,
+          "retweet_count": 140,
+          "reply_count": 95,
+          "engagement_score": 3105,
+          "url": "https://x.com/kimmonismus/status/2126577079109992663"
         },
         {
-          "id": "2125686451040141493",
-          "text": "Even google is now very bullish for AGI before (!) 2028. remember how they define AGI:",
-          "created_at": "2026-11-25T20:21:57.000Z",
-          "like_count": 1961,
-          "retweet_count": 138,
-          "reply_count": 48,
-          "engagement_score": 2285,
-          "url": "https://x.com/kimmonismus/status/2125686451040141493"
+          "id": "2127135295628013607",
+          "text": "looks like the rumors were correct and Anthropic indeed made a big breakthrough theoretical cryptanalysis. \n\nIf Anthropic found a practical way to break RSA-2048, attackers could decrypt archived data protected by RSA, impersonate websites, and forge signatures on software updates. Organizations would have to replace affected certificates and move to other cryptographic algorithms.\n\nBut even more importantly: when Anthropic figured it out, others can do so as well. And *this* would be concerning.\n\n[Quoting @AndrewCurran_] Anthropic has made a major breakthrough in theoretical cryptanalysis. The results were presented less than two weeks ago, on November 17th, at an invitation-only gathering called the Lattice Frontier Workshop - convened behind closed doors at MIT CSAIL, with NIST’s post-quantum …",
+          "created_at": "2026-11-29T20:19:09.000Z",
+          "like_count": 2514,
+          "retweet_count": 201,
+          "reply_count": 94,
+          "engagement_score": 3010,
+          "url": "https://x.com/kimmonismus/status/2127135295628013607"
         },
         {
-          "id": "2125651424209956976",
-          "text": "Google \"effectively increased Neon usage on the subscription by close to 75% through caching and harness improvements\" in the last 5 days\n\nToday OpenAI sent out a message that they are going to lower your rates on your subscription plans, without specifying how much.\n\nIt annoys me that it’s not clear to what extent the rates in Codex change with Sol and Astra, while at the same time, Google is currently doing everything right.",
-          "created_at": "2026-11-25T18:02:46.000Z",
-          "like_count": 1852,
-          "retweet_count": 84,
-          "reply_count": 86,
-          "engagement_score": 2106,
-          "url": "https://x.com/kimmonismus/status/2125651424209956976"
+          "id": "2126822308488614132",
+          "text": "Here we go: Google deepmind staff already hyping up the next big model \n\n“I’ve already moved on, which probably tells you how I feel about what’s coming :)”\n\nBrace your self for googles large model!\n\n[Quoting @Ar_Douillard] Love seeing people get excited about Neon!\n\nI’ve already moved on, which probably tells you how I feel about what’s coming :)",
+          "created_at": "2026-11-28T23:35:27.000Z",
+          "like_count": 2579,
+          "retweet_count": 85,
+          "reply_count": 60,
+          "engagement_score": 2809,
+          "url": "https://x.com/kimmonismus/status/2126822308488614132"
         }
       ]
     }
   ],
   "errors": [
-    "The fixed account @RyanPGreenblatt was included in X Recent search, but the profile could not be verified: X showed that the account does not exist."
+    "@RyanPGreenblatt: X profile page shows \"This account doesn’t exist\" (checked 2026-11-30 via normal page load); not verified, not treated as no-update"
   ],
-  "generated_at": "2026-11-27T15:23:21.249503+00:00"
+  "generated_at": "2026-11-30T02:48:49.986107+00:00"
 }
