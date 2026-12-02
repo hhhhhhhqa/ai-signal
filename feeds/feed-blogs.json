@@ -1,6 +1,33 @@
 {
   "articles": [
     {
+      "id": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "source": "deepmind",
+      "source_name": "Google DeepMind",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "published": "2026-12-01T17:01:46+00:00",
+      "summary": "CellGemma predicts how human cells respond to candidate treatments to help researchers prioritize cancer therapy strategies."
+    },
+    {
+      "id": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "source": "deepmind",
+      "source_name": "Google DeepMind",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "published": "2026-12-01T16:58:29+00:00",
+      "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts."
+    },
+    {
+      "id": "https://openai.com/index/openai-aws-reinvent-2026",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "published": "2026-12-01T16:30:00+00:00",
+      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production."
+    },
+    {
       "id": "https://openai.com/business/customer-stories/netomi-2026",
       "source": "openai",
       "source_name": "OpenAI",
@@ -17,26 +44,8 @@
       "url": "https://www.anthropic.com/research/server-firmware-vulnerability",
       "published": "2026-11-30T00:00:00+00:00",
       "summary": "Working with an internal research model, we found and helped patch an 18-year-old vulnerability in EDK II, the open-source project that underpins most server firmware. Here, we explain how the flaw works, who could exploit it, and why the fix could take months to reach deployed machines."
-    },
-    {
-      "id": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "title": "People must remain in control of the future",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "published": "2026-11-30T00:00:00+00:00",
-      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable."
-    },
-    {
-      "id": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-      "published": "2026-11-30T00:00:00+00:00",
-      "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav."
     }
   ],
   "errors": null,
-  "generated_at": "2026-12-01T02:17:43.433542+00:00"
+  "generated_at": "2026-12-02T03:48:29.569765+00:00"
 }
