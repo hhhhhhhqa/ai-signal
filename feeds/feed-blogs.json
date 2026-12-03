@@ -1,6 +1,78 @@
 {
   "articles": [
     {
+      "id": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "title": "The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "published": "2026-12-02T20:00:00+00:00",
+      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
+    },
+    {
+      "id": "https://openai.com/business/customer-stories/leave-a-nest",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "published": "2026-12-02T20:00:00+00:00",
+      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack."
+    },
+    {
+      "id": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "published": "2026-12-02T08:00:00+00:00",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards."
+    },
+    {
+      "id": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "published": "2026-12-02T01:05:00+00:00",
+      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin."
+    },
+    {
+      "id": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "source": "anthropic",
+      "source_name": "Anthropic",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "published": "2026-12-02T00:00:00+00:00",
+      "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
+    },
+    {
+      "id": "https://www.anthropic.com/research/wellbeing-ai-use",
+      "source": "anthropic",
+      "source_name": "Anthropic",
+      "title": "Wellbeing and AI use: a study of 2,000 Claude users",
+      "url": "https://www.anthropic.com/research/wellbeing-ai-use",
+      "published": "2026-12-02T00:00:00+00:00",
+      "summary": "We studied how about 2,000 Claude users’ wellbeing relates to their AI use. How they approached AI tended to be more closely linked to wellbeing than how much they used Claude."
+    },
+    {
+      "id": "https://www.anthropic.com/research/finding-logic-bugs",
+      "source": "anthropic",
+      "source_name": "Anthropic",
+      "title": "Finding logic bugs without general-purpose bug oracles",
+      "url": "https://www.anthropic.com/research/finding-logic-bugs",
+      "published": "2026-12-02T00:00:00+00:00",
+      "summary": "Logic bugs rarely trigger the failures that automated tools detect. We tested four ways of using LLMs to find them, and found that the simplest methods worked best."
+    },
+    {
+      "id": "https://openai.com/business/customer-stories/godaddy",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "url": "https://openai.com/business/customer-stories/godaddy",
+      "published": "2026-12-02T00:00:00+00:00",
+      "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development."
+    },
+    {
       "id": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
       "source": "deepmind",
       "source_name": "Google DeepMind",
@@ -17,35 +89,8 @@
       "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
       "published": "2026-12-01T16:58:29+00:00",
       "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts."
-    },
-    {
-      "id": "https://openai.com/index/openai-aws-reinvent-2026",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026",
-      "published": "2026-12-01T16:30:00+00:00",
-      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production."
-    },
-    {
-      "id": "https://openai.com/business/customer-stories/netomi-2026",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "url": "https://openai.com/business/customer-stories/netomi-2026",
-      "published": "2026-11-30T08:00:00+00:00",
-      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it."
-    },
-    {
-      "id": "https://www.anthropic.com/research/server-firmware-vulnerability",
-      "source": "anthropic",
-      "source_name": "Anthropic",
-      "title": "Finding and fixing an 18-year-old vulnerability in server firmware",
-      "url": "https://www.anthropic.com/research/server-firmware-vulnerability",
-      "published": "2026-11-30T00:00:00+00:00",
-      "summary": "Working with an internal research model, we found and helped patch an 18-year-old vulnerability in EDK II, the open-source project that underpins most server firmware. Here, we explain how the flaw works, who could exploit it, and why the fix could take months to reach deployed machines."
     }
   ],
   "errors": null,
-  "generated_at": "2026-12-02T03:48:29.569765+00:00"
+  "generated_at": "2026-12-03T06:50:42.674625+00:00"
 }
