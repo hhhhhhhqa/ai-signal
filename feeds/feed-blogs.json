@@ -1,24 +1,33 @@
 {
   "articles": [
     {
-      "id": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "id": "https://openai.com/index/millennium-expands-openai-access",
       "source": "openai",
       "source_name": "OpenAI",
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "published": "2026-12-05T09:00:00+00:00",
-      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected."
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "published": "2026-12-08T05:00:00+00:00",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams."
     },
     {
-      "id": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "id": "https://www.anthropic.com/research/social-science-rct",
       "source": "anthropic",
       "source_name": "Anthropic",
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "published": "2026-12-05T00:00:00+00:00",
-      "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
+      "title": "Can coding agents accelerate social science?",
+      "url": "https://www.anthropic.com/research/social-science-rct",
+      "published": "2026-12-07T00:00:00+00:00",
+      "summary": "We randomly gave 400 social scientists access to Claude Code. After six months, they had started 14% more empirical projects than a control group, but hadn’t submitted or posted more papers."
+    },
+    {
+      "id": "https://www.anthropic.com/research/working-papers/2026-03",
+      "source": "anthropic",
+      "source_name": "Anthropic",
+      "title": "Coding Agents in the Social Sciences",
+      "url": "https://www.anthropic.com/research/working-papers/2026-03",
+      "published": "2026-12-07T00:00:00+00:00",
+      "summary": "How are AI coding agents transforming research? Starting in February 2026, we began surveying social scientists about their AI use. Regular use of coding agents increased from 20% to 40% over 6 months…"
     }
   ],
   "errors": null,
-  "generated_at": "2026-12-07T02:11:30.846302+00:00"
+  "generated_at": "2026-12-08T14:00:59.068507+00:00"
 }
