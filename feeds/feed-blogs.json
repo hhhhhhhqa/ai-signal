@@ -1,6 +1,33 @@
 {
   "articles": [
     {
+      "id": "https://openai.com/index/vulnerability-response-with-ai",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "published": "2026-12-08T18:00:00+00:00",
+      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
+    },
+    {
+      "id": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "source": "deepmind",
+      "source_name": "Google DeepMind",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "published": "2026-12-08T14:20:38+00:00",
+      "summary": "Nano Banana 3 is our most precise image model with transparent backgrounds, consistent characters, and durable multi-turn edits."
+    },
+    {
+      "id": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "published": "2026-12-08T08:00:00+00:00",
+      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak."
+    },
+    {
       "id": "https://openai.com/index/millennium-expands-openai-access",
       "source": "openai",
       "source_name": "OpenAI",
@@ -8,6 +35,15 @@
       "url": "https://openai.com/index/millennium-expands-openai-access",
       "published": "2026-12-08T05:00:00+00:00",
       "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams."
+    },
+    {
+      "id": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+      "source": "anthropic",
+      "source_name": "Anthropic",
+      "title": "Using Claude to find a new dwarf planet candidate in public telescope data",
+      "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+      "published": "2026-12-08T00:00:00+00:00",
+      "summary": "Claude searched public telescope archives and found a bright new dwarf planet candidate beyond Neptune, the same object a team at MIT found in parallel."
     },
     {
       "id": "https://www.anthropic.com/research/social-science-rct",
@@ -29,5 +65,5 @@
     }
   ],
   "errors": null,
-  "generated_at": "2026-12-08T14:00:59.068507+00:00"
+  "generated_at": "2026-12-09T09:08:48.113842+00:00"
 }
