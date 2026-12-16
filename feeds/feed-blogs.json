@@ -1,6 +1,15 @@
 {
   "articles": [
     {
+      "id": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "published": "2026-12-16T00:00:00+00:00",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation."
+    },
+    {
       "id": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
       "source": "deepmind",
       "source_name": "Google DeepMind",
@@ -10,15 +19,6 @@
       "summary": "Google introduces Lyria 4, a new music AI model offering stem editing and studio-grade audio for co-production. See what's new."
     },
     {
-      "id": "https://openai.com/index/the-judgement-bubble",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "title": "The judgement bubble",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "published": "2026-12-15T18:00:00+00:00",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI."
-    },
-    {
       "id": "https://openai.com/index/dynamic-weird-machine-programming",
       "source": "openai",
       "source_name": "OpenAI",
@@ -26,6 +26,15 @@
       "url": "https://openai.com/index/dynamic-weird-machine-programming",
       "published": "2026-12-15T18:00:00+00:00",
       "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
+    },
+    {
+      "id": "https://openai.com/index/the-judgement-bubble",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "published": "2026-12-15T18:00:00+00:00",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI."
     },
     {
       "id": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
@@ -98,17 +107,8 @@
       "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
       "published": "2026-12-15T00:00:00+00:00",
       "summary": "Labor productivity is growing faster in US industries that are more exposed to AI, although AI is likely not the only cause. So far, AI hasn’t visibly affected unemployment or wages, but career plans and job tasks are changing."
-    },
-    {
-      "id": "https://openai.com/index/norad-tracks-santa-2026",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "url": "https://openai.com/index/norad-tracks-santa-2026",
-      "published": "2026-12-14T20:00:00+00:00",
-      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story."
     }
   ],
   "errors": null,
-  "generated_at": "2026-12-16T09:28:13.545019+00:00"
+  "generated_at": "2026-12-16T12:44:22.588594+00:00"
 }
